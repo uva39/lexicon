@@ -1,0 +1,349 @@
+@use "./variables.scss" as *;
+
+// ─────────────────────────────────────────────
+// Lexicon 스타일: 나무위키를 참고한 긴 글 읽기용 화면
+// 색은 quartz.config.yaml의 theme.colors에서 정한다.
+//   --secondary: 링크(파랑)   --tertiary: 포인트(청록)
+// ─────────────────────────────────────────────
+
+// ── 본문 글자 ──
+article {
+  font-size: 1rem;
+  line-height: 1.8;
+  word-break: keep-all; // 한국어를 어절 단위로 줄바꿈
+  overflow-wrap: break-word;
+  letter-spacing: -0.005em;
+
+  p,
+  li,
+  tbody {
+    line-height: 1.8;
+  }
+
+  p {
+    margin: 0.9em 0;
+  }
+
+  li {
+    margin: 0.3em 0;
+  }
+
+  strong {
+    font-weight: $boldWeight;
+    color: var(--dark);
+  }
+
+  em {
+    font-style: italic;
+    padding-right: 0.08em; // 기울인 글자가 뒤따르는 글자에 붙지 않게
+  }
+}
+
+// ── 링크: 배경 상자 없이 파란 글자, 마우스를 올리면 밑줄 ──
+a.internal,
+a.external {
+  font-weight: inherit;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  color: var(--secondary);
+
+  &:hover {
+    color: var(--secondary);
+    text-decoration: underline;
+  }
+}
+
+// ── 문서 제목 ──
+.page-header h1.article-title {
+  font-size: 2.1rem;
+  font-weight: $boldWeight;
+  margin: 0.4rem 0 0.6rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--tertiary);
+  color: var(--dark);
+  word-break: keep-all;
+}
+
+// 작성일·읽는 시간: 제목 아래 오른쪽에 작게
+.page-header p.content-meta {
+  margin: 0 0 0.8rem;
+  text-align: right;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+// ── 분류 상자 (태그) ──
+.page-header ul.tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0;
+  margin: 0 0 1rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 0;
+  list-style: none;
+  font-size: 0.9rem;
+
+  &::before {
+    content: "분류";
+    font-weight: $boldWeight;
+    color: var(--dark);
+    margin-right: 0.6rem;
+  }
+
+  li {
+    margin: 0;
+    padding: 0;
+
+    & + li::before {
+      content: "|";
+      color: var(--lightgray);
+      margin: 0 0.5rem;
+    }
+  }
+
+  a.internal.tag-link {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    color: var(--secondary);
+    font-weight: $normalWeight;
+    font-size: 0.9rem;
+
+    &::before {
+      content: none; // '#' 표시 제거
+    }
+  }
+}
+
+// ── 목차 상자 ──
+.page-header .toc {
+  display: inline-block;
+  min-width: 14rem;
+  max-width: 100%;
+  margin: 0.4rem 0 1.4rem;
+  padding: 0.7rem 1.4rem 0.8rem 1rem;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+
+  .toc-header {
+    font-size: 1.05rem;
+    font-weight: $boldWeight;
+    color: var(--dark);
+    margin: 0 0 0.3rem;
+    padding: 0;
+  }
+
+  // 목차 제목을 '목차'로
+  .toc-header h3 {
+    font-size: 0;
+    margin: 0;
+
+    &::before {
+      content: "목차";
+      font-size: 1.05rem;
+    }
+  }
+
+  ul.toc-content {
+    counter-reset: toc1;
+    margin: 0;
+    padding: 0;
+    max-height: none;
+    overflow: visible;
+
+    li {
+      list-style: none;
+      margin: 0.15rem 0;
+      line-height: 1.6;
+
+      a {
+        color: var(--darkgray);
+        opacity: 1;
+        font-size: 0.95rem;
+        font-weight: $normalWeight;
+
+        &:hover {
+          color: var(--secondary);
+          text-decoration: underline;
+        }
+      }
+    }
+
+    // 본문 소제목과 같은 번호를 붙인다 (연결·출처는 번호 없음)
+    li.depth-0 {
+      counter-increment: toc1;
+      counter-reset: toc2;
+
+      & > a::before {
+        content: counter(toc1) ". ";
+        color: var(--secondary);
+      }
+    }
+
+    li.depth-1 {
+      counter-increment: toc2;
+      padding-left: 1.2rem;
+
+      & > a::before {
+        content: counter(toc1) "." counter(toc2) ". ";
+        color: var(--secondary);
+      }
+    }
+
+    li.depth-0:has(> a[href="#연결"]),
+    li.depth-0:has(> a[href="#출처"]) {
+      counter-increment: none;
+
+      & > a::before {
+        content: none;
+      }
+    }
+  }
+}
+
+// ── 소제목: 번호 + 밑줄 ──
+article .markdown-rendered {
+  counter-reset: h2;
+}
+
+article .el-h2 {
+  counter-increment: h2;
+  counter-reset: h3;
+}
+
+article .el-h3 {
+  counter-increment: h3;
+}
+
+article h2 {
+  font-size: 1.5rem;
+  font-weight: $boldWeight;
+  color: var(--dark);
+  margin: 2.4rem 0 1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--lightgray);
+  line-height: 1.4;
+
+  &::before {
+    content: counter(h2) ". ";
+    color: var(--secondary);
+  }
+}
+
+article h3 {
+  font-size: 1.2rem;
+  font-weight: $boldWeight;
+  color: var(--dark);
+  margin: 1.8rem 0 0.8rem;
+  line-height: 1.4;
+
+  &::before {
+    content: counter(h2) "." counter(h3) ". ";
+    color: var(--secondary);
+  }
+}
+
+// 연결·출처는 번호 없이
+article .el-h2:has(> h2#연결),
+article .el-h2:has(> h2#출처) {
+  counter-increment: none;
+
+  & > h2::before {
+    content: none;
+  }
+}
+
+// 출처 목록은 작게
+article .el-h2:has(> h2#출처) ~ .el-ul {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+// ── 표: 테두리 있는 칸 ──
+article .table-container {
+  margin: 1.2rem 0;
+
+  & > table {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+    border: 1px solid var(--lightgray);
+    font-size: 0.95rem;
+
+    & > * {
+      line-height: 1.6;
+    }
+  }
+
+  th,
+  td {
+    border: 1px solid var(--lightgray);
+    padding: 0.45rem 0.75rem;
+    vertical-align: top;
+    word-break: keep-all;
+  }
+
+  th {
+    background: var(--highlight);
+    color: var(--dark);
+    font-weight: $boldWeight;
+  }
+
+  tr {
+    border-bottom: none;
+  }
+}
+
+// ── 상자(callout): 왼쪽 굵은 선 + 옅은 바탕 ──
+article .callout {
+  border-radius: 0;
+  border: 1px solid var(--lightgray);
+  border-left-width: 5px;
+  margin: 1.2rem 0;
+
+  .callout-title {
+    font-weight: $boldWeight;
+  }
+
+  // '한 줄로' 요약 상자는 청록
+  &.abstract {
+    --color: var(--tertiary);
+    border-left-color: var(--tertiary);
+    background: var(--highlight);
+  }
+}
+
+// ── 사이트 이름 ──
+.page-title,
+.page-title a {
+  color: var(--tertiary);
+  font-weight: $boldWeight;
+}
+
+// ── 휴대폰 ──
+@media all and ($mobile) {
+  article {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .page-header h1.article-title {
+    font-size: 1.8rem;
+  }
+
+  article h2 {
+    font-size: 1.35rem;
+  }
+
+  .page-header .toc {
+    display: block;
+  }
+
+  // 소제목 옆 링크 아이콘이 줄을 넘겨 빈 줄을 만들지 않게 숨긴다
+  article :is(h2, h3, h4)[id] > a[role="anchor"] {
+    display: none;
+  }
+}

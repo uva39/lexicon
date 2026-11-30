@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5/quartz/plugins/quartz-plugins.schema.json
 # Quartz 기본 설정(quartz.config.default.yaml) 위에 바꾼 것만 적는다.
+# 화면 스타일은 quartz/styles/custom.scss에 있다.
 extends: default
 configuration:
   pageTitle: Lexicon
@@ -9,13 +10,50 @@ configuration:
   analytics: null
   theme:
     typography:
-      title: Noto Serif KR
-      header: Noto Serif KR
+      title: Noto Sans KR
+      header: Noto Sans KR
       body: Noto Sans KR
       code: IBM Plex Mono
+    colors:
+      # 나무위키처럼: 흰 바탕, 짙은 회색 본문, 파란 링크, 청록 포인트
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#dddddd"
+        gray: "#7a7a7a"
+        darkgray: "#373a3c"
+        dark: "#212529"
+        secondary: "#0275d8"
+        tertiary: "#00a495"
+        highlight: "rgba(0, 164, 149, 0.08)"
+      darkMode:
+        light: "#1c1d1f"
+        lightgray: "#3a3c40"
+        gray: "#9a9a9a"
+        darkgray: "#dcdcdc"
+        dark: "#f2f2f2"
+        secondary: "#6fb6ff"
+        tertiary: "#2fcfb7"
+        highlight: "rgba(47, 207, 183, 0.10)"
 plugins:
   # 사용자 도메인이 없으므로 CNAME 파일을 만들지 않는다
   - source: "@quartz-community/cname"
+    enabled: false
+  # 목차를 오른쪽 사이드바에서 본문 위 상자로 옮긴다
+  - source: "@quartz-community/table-of-contents"
+    options:
+      maxDepth: 3
+    layout:
+      position: beforeBody
+      priority: 40
+  - source: "@quartz-community/breadcrumbs"
+    options:
+      rootName: 홈
+  # 영어로만 나오는 '읽는 시간'은 숨긴다
+  - source: "@quartz-community/content-meta"
+    options:
+      showReadingTime: false
+  # 속성 상자는 끄고, 태그는 '분류' 줄로 보여 준다
+  - source: "@quartz-community/note-properties"
     enabled: false
   - source: "@quartz-community/tag-list"
     enabled: true
