@@ -9,8 +9,7 @@
 ## 단어
 
 - [x] ambience
-- [ ] attire
-  - 구상: 고대 프랑스어 *atirier*('정돈하다') ← *a tire*('차례대로'), *tire*('줄, 열', tier와 같은 말). 바퀴의 *tire*가 attire의 준말이라는 설. dress(*dresser* '바로 세우다'), apparel('갖춤'), habit 등 옷을 뜻하는 말이 '정돈·준비'에서 온 점. 칼라일 『의상철학』, 『햄릿』의 "the apparel oft proclaims the man", 『리어 왕』, 단발령과 복제 개혁. lavish 4절의 사치 금지법과 이어진다.
+- [x] attire
 - [ ] cavity
   - 구상: 라틴어 *cavus*('빈'). 어근 후보 *\*ḱewh₁-*('부풀다; 둥근 천장, 구멍')는 부푼 것과 빈 것이 한 뿌리라는 점이 흥미롭다(cave, cage, excavate, cumulus 등). 충치(蟲齒)라는 이름과 '치아 벌레' 설(포샤르 1728이 부정), 『노자』 11장(그릇과 방은 빈 곳 덕에 쓰인다), 腔(살+빔), 수돗물 불소화 논쟁.
 - [ ] coherent
