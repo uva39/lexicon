@@ -45,7 +45,7 @@
 - [x] riverbed
 - [x] rural
 - [x] spontaneous
-- [ ] substandard
+- [x] substandard
 - [ ] surpass
   - 조사해 둔 것
     - 어원(Online Etymology Dictionary): 1550년대, 프랑스어 *surpasser*('넘어가다, 능가하다', 16세기) ← *sur-*('너머') + *passer*('지나가다'). *pass*는 통속 라틴어 *\*passare* ← 라틴어 *passus*('걸음') ← 인도유럽조어 *\*pete-*('펼치다'). 형용사 *surpassing* 1570년대, *unsurpassable* 1610년대.
