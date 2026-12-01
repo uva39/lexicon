@@ -26,7 +26,7 @@
 - [x] foster
 - [x] foul
 - [x] genuine
-- [ ] groundbreaking
+- [x] groundbreaking
 - [x] herd
 - [ ] hind
 - [ ] impractical
