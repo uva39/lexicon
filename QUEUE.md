@@ -12,7 +12,7 @@
 - [x] deity
 - [x] drawback
 - [x] engaging
-- [ ] esteem
+- [x] esteem
 - [ ] fertile
 - [x] foster
 - [ ] genuine

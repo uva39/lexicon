@@ -121,7 +121,7 @@ engage는 '묶는다'는 한 가지 구조를 유지하면서 묶이는 대상�
 
 - 어근: [[wedh|*wedʰ-]]
 - 주제: [[economy-of-relations|관계를 말하는 돈의 언어]]
-- 이어지는 단어: [[peculiar]] (fellow: 재산을 함께 내놓은 사람)
+- 이어지는 단어: [[peculiar]] (fellow: 재산을 함께 내놓은 사람), [[esteem]] (값을 매기다)
 
 ## 출처
 
