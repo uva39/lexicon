@@ -14,7 +14,7 @@
 - [x] coherent
 - [x] crust
 - [x] deity
-- [ ] deliberate
+- [x] deliberate
 - [ ] discrepancy
 - [ ] downplay
 - [x] drawback
