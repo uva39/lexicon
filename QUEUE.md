@@ -19,11 +19,11 @@
 - [x] herd
 - [x] installment
 - [x] landform
-- [ ] lavish
-- [ ] mitigation
-- [ ] offspring
-- [ ] proximity
-- [ ] riverbed
+- [~] lavish (작업 중 2026-12-01 09:48 KST)
+- [~] mitigation (작업 중 2026-12-01 09:48 KST)
+- [~] offspring (작업 중 2026-12-01 09:48 KST)
+- [~] proximity (작업 중 2026-12-01 09:48 KST)
+- [~] riverbed (작업 중 2026-12-01 09:48 KST)
 - [ ] spontaneous
 - [ ] surpass
 - [ ] viable
