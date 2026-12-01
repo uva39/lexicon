@@ -24,7 +24,7 @@
 - [x] esteem
 - [x] fertile
 - [x] foster
-- [ ] foul
+- [x] foul
 - [x] genuine
 - [ ] groundbreaking
 - [x] herd
