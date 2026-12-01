@@ -15,7 +15,7 @@
 - [x] crust
 - [x] deity
 - [x] deliberate
-- [ ] discrepancy
+- [x] discrepancy
 - [ ] downplay
 - [x] drawback
 - [ ] elaborate
