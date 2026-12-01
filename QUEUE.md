@@ -13,7 +13,7 @@
 - [x] drawback
 - [x] engaging
 - [x] esteem
-- [ ] fertile
+- [x] fertile
 - [x] foster
 - [ ] genuine
 - [ ] herd
