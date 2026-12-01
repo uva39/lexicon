@@ -20,7 +20,7 @@
 - [x] installment
 - [x] landform
 - [x] lavish
-- [~] mitigation (작업 중 2026-12-01 09:58 KST)
+- [x] mitigation
 - [~] offspring (작업 중 2026-12-01 09:58 KST)
 - [~] proximity (작업 중 2026-12-01 09:58 KST)
 - [~] riverbed (작업 중 2026-12-01 09:58 KST)
