@@ -19,7 +19,7 @@
 - [x] herd
 - [x] installment
 - [x] landform
-- [~] lavish (작업 중 2026-12-01 09:58 KST)
+- [x] lavish
 - [~] mitigation (작업 중 2026-12-01 09:58 KST)
 - [~] offspring (작업 중 2026-12-01 09:58 KST)
 - [~] proximity (작업 중 2026-12-01 09:58 KST)

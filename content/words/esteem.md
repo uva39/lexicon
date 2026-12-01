@@ -113,7 +113,7 @@ $$\text{Self-esteem} = \frac{\text{Success}}{\text{Pretensions}}$$
 ## 연결
 
 - 주제: [[economy-of-relations|관계를 말하는 돈의 언어]]
-- 이어지는 단어: [[engaging]] (담보), [[peculiar]] (재산)
+- 이어지는 단어: [[engaging]] (담보), [[peculiar]] (재산), [[lavish]] (퍼붓는 칭찬)
 
 ## 출처
 
