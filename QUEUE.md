@@ -11,7 +11,7 @@
 - [x] ambience
 - [x] attire
 - [x] cavity
-- [ ] coherent
+- [x] coherent
 - [ ] crust
 - [x] deity
 - [ ] deliberate
