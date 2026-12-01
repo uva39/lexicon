@@ -18,7 +18,7 @@
 - [x] discrepancy
 - [x] downplay
 - [x] drawback
-- [ ] elaborate
+- [x] elaborate
 - [x] engaging
 - [ ] erratic
 - [x] esteem
