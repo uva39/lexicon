@@ -19,19 +19,19 @@
 - [x] herd
 - [x] installment
 - [x] landform
-- [ ] lavish
-- [ ] mitigation
-- [ ] offspring
-- [ ] proximity
-- [ ] riverbed
-- [ ] spontaneous
-- [ ] surpass
-- [ ] viable
+- [~] lavish (작업 중 2026-12-01 09:24 KST)
+- [~] mitigation (작업 중 2026-12-01 09:24 KST)
+- [~] offspring (작업 중 2026-12-01 09:24 KST)
+- [~] proximity (작업 중 2026-12-01 09:24 KST)
+- [~] riverbed (작업 중 2026-12-01 09:24 KST)
+- [~] spontaneous (작업 중 2026-12-01 09:24 KST)
+- [~] surpass (작업 중 2026-12-01 09:24 KST)
+- [~] viable (작업 중 2026-12-01 09:24 KST)
 
 ## Day 02
 
-- [ ] attire
-- [ ] cavity
+- [~] attire (작업 중 2026-12-01 09:24 KST)
+- [~] cavity (작업 중 2026-12-01 09:24 KST)
 - [ ] coherent
 - [ ] crust
 - [ ] deliberate
