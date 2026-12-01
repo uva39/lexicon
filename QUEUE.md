@@ -20,7 +20,7 @@
 - [x] drawback
 - [x] elaborate
 - [x] engaging
-- [ ] erratic
+- [x] erratic
 - [x] esteem
 - [x] fertile
 - [x] foster
