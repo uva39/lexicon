@@ -9,7 +9,7 @@
 ## Day 01
 
 - [x] ambience
-- [ ] deity
+- [x] deity
 - [ ] drawback
 - [ ] engaging
 - [ ] esteem
