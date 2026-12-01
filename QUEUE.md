@@ -15,7 +15,7 @@
 - [x] esteem
 - [x] fertile
 - [x] foster
-- [ ] genuine
+- [x] genuine
 - [ ] herd
 - [ ] installment
 - [ ] landform
