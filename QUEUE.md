@@ -46,10 +46,7 @@
 - [x] rural
 - [x] spontaneous
 - [x] substandard
-- [ ] surpass
-  - 조사해 둔 것
-    - 어원(Online Etymology Dictionary): 1550년대, 프랑스어 *surpasser*('넘어가다, 능가하다', 16세기) ← *sur-*('너머') + *passer*('지나가다'). *pass*는 통속 라틴어 *\*passare* ← 라틴어 *passus*('걸음') ← 인도유럽조어 *\*pete-*('펼치다'). 형용사 *surpassing* 1570년대, *unsurpassable* 1610년대.
-  - 구상: 걸음은 다리를 '펼친' 폭이라는 그림. 새 어근 페이지 후보 *\*peth₂-*(pace, compass, expand, fathom 등). 니체 『차라투스트라』의 "Man is something that is to be surpassed"(토머스 커먼 영역), 청출어람(『순자』 권학), 거인의 어깨 위 난쟁이(샤르트르의 베르나르, 뉴턴 1675), 고대인과 근대인 논쟁, '따라잡고 앞지르기' 구호(흐루쇼프, 대약진의 超英趕美).
+- [x] surpass
 - [ ] tectonic
 - [ ] thrive
 - [ ] viable
