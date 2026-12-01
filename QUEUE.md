@@ -12,7 +12,7 @@
 - [x] attire
 - [x] cavity
 - [x] coherent
-- [ ] crust
+- [x] crust
 - [x] deity
 - [ ] deliberate
 - [ ] discrepancy
