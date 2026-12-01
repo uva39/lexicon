@@ -38,7 +38,7 @@
 - [x] landlocked
 - [x] lavish
 - [x] mitigation
-- [ ] offspring
+- [x] offspring
 - [ ] opaque
 - [x] peculiar
 - [ ] proximity
