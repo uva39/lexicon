@@ -31,7 +31,7 @@
 - [x] hind
 - [x] impractical
 - [x] indifference
-- [ ] ingenuity
+- [x] ingenuity
 - [x] installment
 - [ ] insulate
 - [x] landform

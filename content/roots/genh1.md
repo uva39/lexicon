@@ -16,6 +16,7 @@ tags:
 **이 사전의 항목**
 
 - [[genuine]]: 라틴어 *genuinus*(타고난). 다만 *genu*(무릎), *gena*(턱)에서 왔다는 설명도 있다
+- [[ingenuity]]: 라틴어 *ingenuus*(자유인으로 태어난)·*ingenium*(타고난 재주) → 재간
 
 **라틴어 *gignere*, *genus* 경로**
 
