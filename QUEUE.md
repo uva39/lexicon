@@ -39,7 +39,7 @@
 - [x] lavish
 - [x] mitigation
 - [x] offspring
-- [ ] opaque
+- [x] opaque
 - [x] peculiar
 - [ ] proximity
 - [ ] riverbed
