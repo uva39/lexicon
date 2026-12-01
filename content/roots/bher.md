@@ -16,6 +16,7 @@ tags:
 **이 사전의 항목**
 
 - [[fertile]]: 라틴어 *ferre*(나르다) → *fertilis*(많이 맺는) → 비옥한
+- [[indifference]]: 라틴어 *differre*(따로 떼어 나르다) → *indifferens*(차이 없는) → 무관심
 
 **게르만어 경로**
 

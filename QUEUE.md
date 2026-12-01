@@ -30,7 +30,7 @@
 - [x] herd
 - [x] hind
 - [x] impractical
-- [ ] indifference
+- [x] indifference
 - [ ] ingenuity
 - [x] installment
 - [ ] insulate
