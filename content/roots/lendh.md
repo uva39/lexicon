@@ -16,6 +16,7 @@ tags:
 **이 사전의 항목**
 
 - [[landform]]: land + form. 지표의 자연적인 형태
+- [[landlocked]]: land + locked. 땅으로 둘러싸인, 바다로 가는 길이 없는
 
 **게르만어**
 

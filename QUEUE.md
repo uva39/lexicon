@@ -35,7 +35,7 @@
 - [x] installment
 - [x] insulate
 - [x] landform
-- [ ] landlocked
+- [x] landlocked
 - [x] lavish
 - [x] mitigation
 - [ ] offspring
