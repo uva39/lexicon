@@ -41,7 +41,7 @@
 - [x] offspring
 - [x] opaque
 - [x] peculiar
-- [ ] proximity
+- [x] proximity
 - [ ] riverbed
 - [ ] rural
 - [ ] spontaneous
