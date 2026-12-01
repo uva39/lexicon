@@ -129,8 +129,8 @@ date: 2026-11-30
 ## 연결
 
 - 어근: [[peku|*peḱu-]]
-- 주제: [[ownness|'자기 것'의 두 얼굴]], [[pastoral|목축 세계의 어휘]]
-- 이어지는 단어: [[foster]]
+- 주제: [[ownness|'자기 것'의 두 얼굴]], [[pastoral|목축 세계의 어휘]], [[economy-of-relations|관계를 말하는 돈의 언어]]
+- 이어지는 단어: [[foster]], [[engaging]] (wed, wage: 담보의 말)
 
 ## 출처
 
