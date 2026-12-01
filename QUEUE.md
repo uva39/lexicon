@@ -33,7 +33,7 @@
 - [x] indifference
 - [x] ingenuity
 - [x] installment
-- [ ] insulate
+- [x] insulate
 - [x] landform
 - [ ] landlocked
 - [x] lavish
