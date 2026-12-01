@@ -16,7 +16,7 @@
 - [x] deity
 - [x] deliberate
 - [x] discrepancy
-- [ ] downplay
+- [x] downplay
 - [x] drawback
 - [ ] elaborate
 - [x] engaging
