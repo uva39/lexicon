@@ -28,7 +28,7 @@
 - [x] genuine
 - [x] groundbreaking
 - [x] herd
-- [ ] hind
+- [x] hind
 - [ ] impractical
 - [ ] indifference
 - [ ] ingenuity
