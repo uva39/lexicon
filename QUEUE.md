@@ -16,7 +16,7 @@
 - [x] fertile
 - [x] foster
 - [x] genuine
-- [ ] herd
+- [x] herd
 - [ ] installment
 - [ ] landform
 - [ ] lavish
