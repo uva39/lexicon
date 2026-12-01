@@ -43,7 +43,7 @@
 - [x] peculiar
 - [x] proximity
 - [x] riverbed
-- [ ] rural
+- [x] rural
 - [ ] spontaneous
   - 조사해 둔 것
     - 어원(Online Etymology Dictionary): 1650년대, 처음엔 행동에 대해. 후기 라틴어 *spontaneus*('자발적인') ← (*sua*) *sponte*('스스로, 기꺼이'). *sponte*는 *spons*('뜻, 의지')의 탈격이고, 이 명사는 속격 *spontis* 등으로만 남았다. *spons*의 기원은 불확실하다. 드 반(de Vaan)은 spin의 뿌리 *(s)pen-('끌다, 늘이다, 잣다')과 잇는 설을 의미상 받아들이기 어렵다고 본다. Wiktionary는 *spondeō*('서약하다')와 이어질 가능성을 적는다. 어근 페이지 없이 다룰 것(esteem처럼).
