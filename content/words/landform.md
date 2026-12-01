@@ -95,7 +95,7 @@ landform은 처음부터 전문 용어였고, 뜻이 거의 변하지 않았다.
 ## 연결
 
 - 어근: [[lendh|*lendʰ-]]
-- 이어지는 단어: [[fertile]] (비옥한 초승달 지대, 범람원), [[crust]] (지형이 새겨지는 얇은 껍데기), [[groundbreaking]] (평원을 깨뜨린 쟁기와 더스트 볼), [[landlocked]] (같은 land)
+- 이어지는 단어: [[fertile]] (비옥한 초승달 지대, 범람원), [[crust]] (지형이 새겨지는 얇은 껍데기), [[groundbreaking]] (평원을 깨뜨린 쟁기와 더스트 볼), [[landlocked]] (같은 land), [[riverbed]] (물이 깎고 쌓는 바닥)
 
 ## 출처
 

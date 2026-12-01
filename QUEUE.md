@@ -42,7 +42,7 @@
 - [x] opaque
 - [x] peculiar
 - [x] proximity
-- [ ] riverbed
+- [x] riverbed
 - [ ] rural
 - [ ] spontaneous
   - 조사해 둔 것
