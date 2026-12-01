@@ -17,7 +17,7 @@
 - [x] foster
 - [x] genuine
 - [x] herd
-- [ ] installment
+- [x] installment
 - [ ] landform
 - [ ] lavish
 - [ ] mitigation
