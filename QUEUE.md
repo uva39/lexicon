@@ -10,8 +10,7 @@
 
 - [x] ambience
 - [x] attire
-- [ ] cavity
-  - 구상: 라틴어 *cavus*('빈'). 어근 후보 *\*ḱewh₁-*('부풀다; 둥근 천장, 구멍')는 부푼 것과 빈 것이 한 뿌리라는 점이 흥미롭다(cave, cage, excavate, cumulus 등). 충치(蟲齒)라는 이름과 '치아 벌레' 설(포샤르 1728이 부정), 『노자』 11장(그릇과 방은 빈 곳 덕에 쓰인다), 腔(살+빔), 수돗물 불소화 논쟁.
+- [x] cavity
 - [ ] coherent
 - [ ] crust
 - [x] deity
