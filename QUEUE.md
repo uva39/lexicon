@@ -44,13 +44,7 @@
 - [x] proximity
 - [x] riverbed
 - [x] rural
-- [ ] spontaneous
-  - 조사해 둔 것
-    - 어원(Online Etymology Dictionary): 1650년대, 처음엔 행동에 대해. 후기 라틴어 *spontaneus*('자발적인') ← (*sua*) *sponte*('스스로, 기꺼이'). *sponte*는 *spons*('뜻, 의지')의 탈격이고, 이 명사는 속격 *spontis* 등으로만 남았다. *spons*의 기원은 불확실하다. 드 반(de Vaan)은 spin의 뿌리 *(s)pen-('끌다, 늘이다, 잣다')과 잇는 설을 의미상 받아들이기 어렵다고 본다. Wiktionary는 *spondeō*('서약하다')와 이어질 가능성을 적는다. 어근 페이지 없이 다룰 것(esteem처럼).
-    - 연대(etymonline): 사람에 대해 '꾸밈없이 저절로 행동하는'은 1732년(버클리), 말에 대해서는 1856년. *spontaneous generation*(자연 발생) 1650년대, *spontaneous combustion*(자연 발화) 1790년, *spontaneity* 1650년대, 폐어 *spontaneal* 1600년경. Merriam-Webster는 첫 용례를 1605년으로 적는다.
-    - Merriam-Webster의 뜻 여섯 갈래: 타고난 감정·성향에서 바깥의 강제 없이 나옴 / 순간의 충동에서 나옴 / 안에서 움직이는(*self-acting*) / 심거나 가꾸지 않아도 자라는 / 겉보기에 바깥 원인 없이 일어나는 / 꾸미지 않은.
-    - 아리스토텔레스 『자연학』 2권 6장: *to automaton*('저절로', 영역 *spontaneity*)과 *tychē*('운', *chance*)를 가른다. Hardie·Gaye 영역: "the spontaneous is even according to its derivation the case in which the thing itself happens in vain" (*automaton*을 *auto*+*matēn* '헛되이'로 푸는 말놀이). 사람을 맞힌 돌은 맞히려고 떨어진 것이 아니므로 '저절로' 떨어졌다는 예.
-  - 구상: '제 뜻으로'(자유)에서 '누구의 뜻도 아닌 채로'(자연 발생, 자연 발화)로 옮겨 간 단어. 그리스어로 같은 '스스로'인 *automatic*은 기계 쪽으로, *spontaneous*는 자유 쪽으로 갈라졌다. 칸트의 지성의 자발성(*Spontaneität*)과 감성의 수용성, 퍼거슨(1767)·마이클 폴라니·하이에크의 '자생적 질서', 레닌과 룩셈부르크의 '자생성' 논쟁(러시아어 *stikhiinost'*는 '원소, 자연력'에서), 파스퇴르의 자연발생설 반박(1859~1864), 워즈워스 『서정 민요집』 서문(1800)의 *spontaneous overflow*, '자발적이 되어라' 역설, 열역학의 *spontaneous*(ΔG<0, 빠르다는 뜻이 아님), 한자어 自然·自發.
+- [x] spontaneous
 - [ ] substandard
 - [ ] surpass
   - 조사해 둔 것
