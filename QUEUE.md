@@ -49,5 +49,4 @@
 - [x] surpass
 - [x] tectonic
 - [x] thrive
-- [ ] viable
-  - 구상: 프랑스어 *vie*('삶') ← 라틴어 *vita*. 새 어근 페이지 후보 *\*gʷeyh₃-*('살다'). *via*('길')와 헷갈리기 쉽다. 의학의 태아 생존 가능성(*viability*)이 법의 기준선이 된 역사(Roe 1973, Casey 1992, Dobbs 2022, 양쪽 논거를 고르게), *minimum viable population*·*minimum viable product*, 비샤의 생명 정의.
+- [x] viable
